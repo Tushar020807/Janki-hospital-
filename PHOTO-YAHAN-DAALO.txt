@@ -1,0 +1,4 @@
+Do photo is folder mein daal do:
+  doctor.jpg   -> Dr. Vivek Goyal ki photo (khadi, 4:5)
+  hospital.jpg -> hospital ke bahar ki photo (aadi)
+Site par apne aap dikh jayengi.
